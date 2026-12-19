@@ -25,3 +25,6 @@ dev = [
     "ruff>=0.17.7",
     "testcontainers[postgres]>=4.15.0",
 ]
+
+[tool.mypy]
+plugins = ["pydantic.mypy"]
